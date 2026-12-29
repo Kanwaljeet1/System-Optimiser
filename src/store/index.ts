@@ -1,4 +1,19 @@
 import { create } from 'zustand';
+// 1. AT THE TOP OF THE FILE:
+import { invoke, isTauri } from '@tauri-apps/api/core';
+
+// 2. INSIDE YOUR COMPONENT OR FUNCTION:
+async function handleAction() {
+  // Check if running inside Tauri before calling invoke
+  if (!isTauri()) {
+    console.warn('Not running in Tauri desktop window');
+    return;
+  }
+
+  const result = await invoke('your_command_name', { key: 'value' });
+  console.log(result);
+}
+
 import type {
   SystemMetrics,
   ViewType,
