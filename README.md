@@ -1,4 +1,4 @@
-<h2 align="center"> 🌸 Nexus Spring of Code Project </h2>
+<h2 align="center"> 🌸Kernel project in Nexus Spring of Code </h2>
 
 <div align="center">
 
